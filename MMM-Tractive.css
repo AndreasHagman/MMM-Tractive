@@ -27,3 +27,11 @@
 .mmm-tractive .tractive-stale {
   text-align: right;
 }
+
+/* Follow the region: centred in *_center, left-aligned in *_left. */
+.region.center .mmm-tractive .tractive-pet { justify-content: center; }
+.region.center .mmm-tractive .tractive-details,
+.region.center .mmm-tractive .tractive-stale { text-align: center; }
+.region.left .mmm-tractive .tractive-pet { justify-content: flex-start; }
+.region.left .mmm-tractive .tractive-details,
+.region.left .mmm-tractive .tractive-stale { text-align: left; }
