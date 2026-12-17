@@ -1,0 +1,29 @@
+.mmm-tractive .tractive-pet {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.5em;
+}
+
+.mmm-tractive .tractive-pet-icon,
+.mmm-tractive .tractive-name {
+  color: var(--color-text-dimmed, #666);
+}
+
+.mmm-tractive .tractive-battery {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+}
+
+/* Normal: muted, so it doesn't compete with the rest of the mirror. */
+.mmm-tractive .tractive-normal { color: var(--color-text, #aaa); }
+.mmm-tractive .tractive-warn { color: #f0c040; }
+.mmm-tractive .tractive-low { color: #ff5555; font-weight: bold; }
+.mmm-tractive .tractive-charging { color: #6fdc6f; }
+.mmm-tractive .tractive-unknown { color: var(--color-text-dimmed, #666); }
+
+.mmm-tractive .tractive-details,
+.mmm-tractive .tractive-stale {
+  text-align: right;
+}

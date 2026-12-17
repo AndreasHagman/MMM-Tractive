@@ -1,0 +1,11 @@
+{
+  "LOADING": "Tractive: loading…",
+  "UPDATED": "updated {time}",
+  "CHARGING": "charging",
+  "POWER_SAVING": "power saving",
+  "LAST_SEEN": "seen {time}",
+  "ACTIVITY": "{active}/{goal} min active",
+  "ERROR_AUTH": "Tractive: login failed",
+  "ERROR_RATE_LIMIT": "Tractive: rate limited",
+  "ERROR_GENERIC": "Tractive: no connection"
+}

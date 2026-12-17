@@ -1,0 +1,11 @@
+{
+  "LOADING": "Tractive: laster…",
+  "UPDATED": "oppdatert {time}",
+  "CHARGING": "lader",
+  "POWER_SAVING": "strømsparing",
+  "LAST_SEEN": "sett {time}",
+  "ACTIVITY": "{active}/{goal} min aktiv",
+  "ERROR_AUTH": "Tractive: innlogging feilet",
+  "ERROR_RATE_LIMIT": "Tractive: for mange forespørsler",
+  "ERROR_GENERIC": "Tractive: ingen kontakt"
+}

@@ -1,0 +1,28 @@
+{
+  "name": "mmm-tractive",
+  "version": "1.0.0",
+  "description": "MagicMirror² module showing your pet's Tractive GPS tracker status: battery, charging, power saving, last position and activity.",
+  "main": "MMM-Tractive.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AndreasHagman/MMM-Tractive"
+  },
+  "keywords": [
+    "magic mirror",
+    "MagicMirror",
+    "module",
+    "tractive",
+    "pet",
+    "dog",
+    "gps"
+  ],
+  "author": "Andreas Hagman",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "check": "node scripts/check.js"
+  }
+}
